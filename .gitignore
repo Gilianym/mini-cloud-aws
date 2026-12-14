@@ -1,0 +1,12 @@
+# Terraform: plugins descargados y estado (el estado puede contener datos sensibles)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Credenciales y claves: nunca al repo
+*.pem
+*.csv
+.aws/
+id_*
