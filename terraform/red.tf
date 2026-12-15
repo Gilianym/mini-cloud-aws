@@ -19,7 +19,7 @@ resource "aws_internet_gateway" "igw" {
 resource "aws_subnet" "publica" {
   vpc_id                  = aws_vpc.mini_cloud.id
   cidr_block              = "10.0.1.0/24"
-  availability_zone = "eu-north-1a"
+  availability_zone       = "eu-north-1a"
   map_public_ip_on_launch = true
 
   tags = {
