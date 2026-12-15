@@ -4,16 +4,6 @@
 
 Versión en AWS de [Mini Cloud](https://github.com/Gilianym/mini-cloud-lab), mi plataforma Kubernetes casera sobre Proxmox. La idea es repetir el mismo proyecto en un proveedor cloud para aprender cómo se trabaja con AWS: cuentas, permisos, redes y costes.
 
-## Estado
-
-| Fase | Qué incluye | Estado |
-|---|---|---|
-| Sprint 0: cuenta segura | MFA en la cuenta root, usuario IAM de trabajo, aviso de gasto, AWS CLI y clave SSH generada en local | ✅ |
-| Sprint 1: red | VPC, subnet pública, Internet Gateway y tabla de rutas con Terraform | ✅ |
-| Sprint 1: cortafuegos | Security Group: SSH solo desde mi IP y tráfico interno entre nodos | ⬜ |
-| Sprint 1: máquinas | 3 instancias EC2 (1 control plane y 2 workers) | ⬜ |
-| Configuración y clúster | Ansible y k3s, reutilizando lo hecho en Mini Cloud | ⬜ |
-
 ## Arquitectura (objetivo)
 
 ```text
