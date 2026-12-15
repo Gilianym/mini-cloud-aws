@@ -1,6 +1,6 @@
 # Mini Cloud en AWS
 
-[![CI](https://github.com/Gilianym/mini-cloud-aws/actions/workflow/ci.yaml/badge.svg)](https://github.com/Gilianym/mini-cloud-aws/actions/workflow/ci.yaml)
+[![CI](https://github.com/Gilianym/mini-cloud-aws/actions/workflows/ci.yaml/badge.svg)](https://github.com/Gilianym/mini-cloud-aws/actions/workflows/ci.yaml)
 
 > 🚧 **En desarrollo.** Hecho: cuenta protegida y red creada con Terraform. Siguiente: cortafuegos, máquinas y clúster.
 
