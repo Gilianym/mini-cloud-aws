@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  terraform:
+    name: Terraform
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: terraform
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+      - name: Comprobar formato
+        run: terraform fmt -check -recursive
+      - name: Inicializar (sin backend)
+        run: terraform init -backend=false
+      - name: Validar
+        run: terraform validate
