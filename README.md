@@ -1,5 +1,7 @@
 # Mini Cloud en AWS
 
+[![CI](https://github.com/Gilianym/mini-cloud-aws/actions/workflows/ci.yaml/badge.svg)](https://github.com/Gilianym/mini-cloud-aws/actions/workflows/ci.yaml)
+
 > 🚧 **En desarrollo.** Hecho: cuenta protegida y red creada con Terraform. Siguiente: cortafuegos, máquinas y clúster.
 
 Versión en AWS de [Mini Cloud](https://github.com/Gilianym/mini-cloud-lab), mi plataforma Kubernetes casera sobre Proxmox. La idea es repetir el mismo proyecto en un proveedor cloud para aprender cómo se trabaja con AWS: cuentas, permisos, redes y costes.
